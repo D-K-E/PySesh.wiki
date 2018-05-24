@@ -1,0 +1,12 @@
+Welcome to the PySesh wiki!
+
+############
+Style Guide
+############
+
+In addition to PEP8, any contributing code should use the following guide for
+style:
+
+- Each new function must come with its test.
+- Each function is signed for input and output types.
+- Docstrings follow the `numpy style <http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html>`_
